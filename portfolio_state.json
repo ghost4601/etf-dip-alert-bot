@@ -1,7 +1,7 @@
 {
-  "total_invested": 9936.0,
-  "total_shares": 36.591227705074786,
-  "cost_basis": 271.5404927127381,
+  "total_invested": 10286.0,
+  "total_shares": 37.80079364369796,
+  "cost_basis": 272.1106889171057,
   "last_profit_target_alerted": 10,
   "purchase_history": [
     {
@@ -227,6 +227,13 @@
       "price": 291.73,
       "shares": 0.8569567751002639,
       "cost_basis": 271.5404927127381
+    },
+    {
+      "timestamp": "2026-12-24 07:56:55",
+      "amount": 350,
+      "price": 289.36,
+      "shares": 1.2095659386231683,
+      "cost_basis": 272.1106889171057
     }
   ]
 }
